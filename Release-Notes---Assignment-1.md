@@ -114,10 +114,23 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ```
 
 ***
-## Accessing the system after the setup is done
- * Now you can go to localhost:3000/ to access the services from the User Interface
- * You can create an account by clicking sign up link and providing the necessary details
- * You can login with your credentials
- * You can submit a task by selecting a date and provided radar stations on the 'submit task' tab
- * After your task is submitted, you can view your results and pasts sessions on 'sessions' tab
- * Feel free to create issues [here](https://github.com/airavata-courses/Yoda/issues/new) related to errors and fixes with appropriate labels and brief description
+## Walk through of the system after firing it up.
+ 
+ > Please ensure that the gateway server and other microservices are running before accessing the client UI, to avoid unnecessary error in data fetch!
+ 
+ 1. Fire up your browser (preferably Chrome 👍 ) and hit localhost:3000/ to access the User Interface.
+ 2. As you see, we have a dashboard home which has features that are accessible to non registered participants. (Feel free to check that out without signup).
+ 2. You can create an account by clicking sign up link and providing the necessary details.
+ 3. You can login with your credentials.
+ 4. You can submit a Nexrad job by selecting a date and provided radar stations on the 'submit' button.
+ 5. After your task is submitted, you can view your results and past activities in **Activities** tab.
+ 
+
+> Feel free to raise issues [here](https://github.com/airavata-courses/Yoda/issues/new), related to enhancements 👍 , bugs 👎  and other observartions 💯  with appropriate labels and brief description.
+
+# Thanks for taking a walk through our system.
+
+## Reach out to us with your feedback:
+- [Goutham Gopal](ggopal@iu.edu)
+- [Shruti Desai](desaish@iu.edu)
+- [Tanvi Thote](tthote@iu.edu)
