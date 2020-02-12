@@ -131,6 +131,6 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 # Thanks for taking a walk through our system.
 
 ## Reach out to us with your feedback:
-- [Goutham Gopal](ggopal@iu.edu)
-- [Shruti Desai](desaish@iu.edu)
-- [Tanvi Thote](tthote@iu.edu)
+- [Goutham Gopal](mailto:ggopal@iu.edu)
+- [Shruti Desai](mailto:desaish@iu.edu)
+- [Tanvi Thote](mailto:tthote@iu.edu)
