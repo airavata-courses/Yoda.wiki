@@ -1,1 +1,1 @@
-![Architecture Diagram](https://github.com/airavata-courses/Yoda/blob/development/ProjectDiagram/Architecture%20Diagram.png)
+..
