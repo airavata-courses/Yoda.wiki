@@ -35,6 +35,8 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 - To run python services, you first need to setup a virtual environment in each of the python service directory.
   [Please follow this link for getting the virtual environment setup](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#installing-virtualenv)
 
+- Please be aware that the below commands are just for running the code in a Windows system. Commands for running in Linux/ macOS will be updated shortly. Thankyou for your patience.
+
 ## 1. Gateway Service
 
 ### Steps to run the service
