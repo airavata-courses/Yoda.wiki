@@ -126,7 +126,7 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
  5. After your task is submitted, you can view your results and past activities in **Activities** tab.
  
 
-> Feel free to raise issues [here](https://github.com/airavata-courses/Yoda/issues/new), related to enhancements 👍 , bugs 👎  and other observartions 💯  with appropriate labels and brief description.
+> Feel free to raise issues [here](https://github.com/airavata-courses/Yoda/issues/new) on future enhancements 👍, bugs 👎  and other observartions 💯  with appropriate labels and a brief description.
 
 # Thanks for taking a walk through our system.
 
