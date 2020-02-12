@@ -32,6 +32,9 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 
 - Open your preferred IDE and open the cloned project folder, oh and keep in mind you might need a lot of terminals to run each microservice concurrently!
 
+- To run python services, you first need to setup a virtual environment in each of the python service directory.
+  [Please follow this link for getting the virtual environment setup](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#installing-virtualenv)
+
 ## 1. Gateway Service
 
 ### Steps to run the service
