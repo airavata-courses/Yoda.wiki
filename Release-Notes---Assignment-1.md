@@ -58,10 +58,11 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ### Steps to run the service
 ```
  1. Within the project directory move to DataRetrieval folder.
- 2. run 'env/bin/activate' command to enter the python virtual environment.
- 3. run 'pip install -r requirements.txt' command to install required packages.
- 4. Move to the Controllers directory.
- 5. run 'python server.py' command to start the service.
+ 2. Run `python -m venv env` to setup the virtual environment to run the service.
+ 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 4. run 'pip install -r requirements.txt' command to install required packages.
+ 5. Move to the Controllers directory.
+ 6. run 'python server.py' command to start the service.
 ```
 
 ## 4. Data Model Service
@@ -69,9 +70,10 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ### Steps to run the service
 ```
  1. Within the project directory move to DataModel folder.
- 2. run 'env/bin/activate' command to enter the python virtual environment.
- 3. run 'pip install -r requirements.txt' command to install required packages.
- 4. run 'python app.py' command to start the Kafka Producer Consumer endpoint for the model service.
+ 2. Run `python -m venv env` to setup the virtual environment to run the service.
+ 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 4. run 'pip install -r requirements.txt' command to install required packages.
+ 5. run 'python app.py' command to start the Kafka Producer Consumer endpoint for the model service.
 ```
 
 ## 5. Data Post Process Service
@@ -79,9 +81,10 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ### Steps to run the service
 ```
  1. Within the project directory move to DataPostProcess folder.
- 2. run 'env/bin/activate' command to enter the python virtual environment.
- 3. run 'pip install -r requirements.txt' command to install required packages.
- 4. run 'python app.py' command to start the Kafka Producer Consumer endpoint for the post process service.
+ 2. Run `python -m venv env` to setup the virtual environment to run the service.
+ 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 4. run 'pip install -r requirements.txt' command to install required packages.
+ 5. run 'python app.py' command to start the Kafka Producer Consumer endpoint for the post process service.
 ```
 
 ## 6. Session Management Service
@@ -100,10 +103,11 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ### Steps to run the service
 ```
  1. Within the project directory move to RealTime folder.
- 2. run 'env/bin/activate' command to enter the python virtual environment.
- 3. run 'pip install -r requirements.txt' command to install required packages.
- 4. Move to the Controllers directory.
- 5. run 'python server.py' command to start the service.
+ 2. Run `python -m venv env` to setup the virtual environment to run the service.
+ 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 4. run 'pip install -r requirements.txt' command to install required packages.
+ 5. Move to the Controllers directory.
+ 6. run 'python server.py' command to start the service.
 ```
 
 
