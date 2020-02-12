@@ -9,7 +9,7 @@ This document is a step-by-step guide to get the system up and running on your l
 git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ```
 
-### Get all this setup done before you proceed with the below links
+### Software Necessary to locally host the system.
 
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [Docker](https://www.docker.com/products/docker-desktop)
@@ -17,16 +17,20 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 4. [Java](https://java.com/en/download/manual.jsp)
 5. [Spring Boot](https://spring.io/tools3/sts/all)
 
+> Get all the above installation complete without error before moving on with the rest of the documentation!
+
+> You don't have to worry about Database setup as it is handled by Mongo Client on cloud. All the necessary connections are already pre-built into the microservices.
  
 # Running Zookeeper and Kafka
 ```
 - Open the project folder and move to the Docker-files folder.
-- Run the command:
-`docker-compose up`
+- Run the command: `docker-compose up`
 - Zookeeper and Kafka will start running locally on port 9092.
 ```
 
-# Getting started with the system setup now.
+# Now get started with the system setup for running each microservice and connecting it to the UI.
+
+- Open your preferred IDE and open the cloned project folder, oh and keep in mind you might need a lot of terminals to run each microservice concurrently!
 
 ## 1. Gateway Service
 
@@ -79,9 +83,13 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 
 ## 6. Session Management Service
 
+> Assuming you have Spring Boot application installed in your system.
+
+
 ### Steps to run the service
 ```
- 1. Within the project directory move to Session folder.
+ 1. Import folder "Yoda/Session/KafkaConsumer" in Spring Boot.
+ 2. Run the project as "Spring Boot App".
 ```
 
 ## 7. Real Time Service
@@ -112,4 +120,4 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
  * You can login with your credentials
  * You can submit a task by selecting a date and provided radar stations on the 'submit task' tab
  * After your task is submitted, you can view your results and pasts sessions on 'sessions' tab
- * Feel free to create issues [here](https://github.com/airavata-courses/Yoda/issues/new) related to errors and fixes with appropriate labels and brief description 
+ * Feel free to create issues [here](https://github.com/airavata-courses/Yoda/issues/new) related to errors and fixes with appropriate labels and brief description
