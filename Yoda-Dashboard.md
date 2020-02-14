@@ -1,4 +1,4 @@
-# Weather Dashboard application created as an academic project as part of B 649: Applied Distributed Systems.
+### Weather Dashboard application created as an academic project as part of B 649: Applied Distributed Systems.
 
 ## Technology Stack Used:
 
