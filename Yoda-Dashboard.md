@@ -15,10 +15,10 @@
 `To be filled!`
 
 ## Architecture Diagram (Revision_2)
-`To be pasted`
+![Architecture Diagram](https://github.com/airavata-courses/Yoda/blob/development/ProjectDiagram/Architecture%20Diagram.png)
 
 ## Sequential Diagram (Revised)
-`To be pasted.`
+![Sequential Diagram](https://github.com/airavata-courses/Yoda/blob/development/ProjectDiagram/Sequence%20Diagram.png)
 
 ## Code Contribution Guidelines
 
