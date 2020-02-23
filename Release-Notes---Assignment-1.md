@@ -56,7 +56,8 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ```
  1. Within the project directory move to DataRetrieval folder.
  2. Inside the service directory run 'python -m venv env' command.
- 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 3.1 For mac/linux run 'env/bin/activate' command to enter the python virtual environment.
+ 3.2 For windows run 'env/Scripts/activate' command to enter the python virtual environment.
  4. run 'pip install -r requirements.txt' command to install required packages.
  5. Move to the Controllers directory.
  6. run 'python server.py' command to start the service.
@@ -68,7 +69,8 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ```
  1. Within the project directory move to DataModel folder.
  2. Inside the service directory run 'python -m venv env' command.
- 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 3.1 For mac/linux run 'env/bin/activate' command to enter the python virtual environment.
+ 3.2 For windows run 'env/Scripts/activate' command to enter the python virtual environment.
  4. run 'pip install -r requirements.txt' command to install required packages.
  5. run 'python app.py' command to start the Kafka Producer Consumer endpoint for the model service.
 ```
@@ -79,7 +81,8 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ```
  1. Within the project directory move to DataPostProcess folder.
  2. Inside the service directory run 'python -m venv env' command.
- 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 3.1 For mac/linux run 'env/bin/activate' command to enter the python virtual environment.
+ 3.2 For windows run 'env/Scripts/activate' command to enter the python virtual environment.
  4. run 'pip install -r requirements.txt' command to install required packages.
  5. run 'python app.py' command to start the Kafka Producer Consumer endpoint for the post process service.
 ```
@@ -101,7 +104,8 @@ git clone -b Release_1 https://github.com/airavata-courses/Yoda.git
 ```
  1. Within the project directory move to RealTime folder.
  2. Inside the service directory run 'python -m venv env' command.
- 3. run 'env/bin/activate' command to enter the python virtual environment.
+ 3.1 For mac/linux run 'env/bin/activate' command to enter the python virtual environment.
+ 3.2 For windows run 'env/Scripts/activate' command to enter the python virtual environment.
  4. run 'pip install -r requirements.txt' command to install required packages.
  5. Move to the Controllers directory.
  6. run 'python server.py' command to start the service.
