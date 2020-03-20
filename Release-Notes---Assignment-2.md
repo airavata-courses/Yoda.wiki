@@ -16,6 +16,7 @@
 ## Detailed report on each improvement
 
 ## Link towards Contribution guidelines page
+[Contribution Guidelines](https://github.com/airavata-courses/Yoda/wiki/Yoda-Contribution-Guidelines)
 
 ## List all the branches and availability of each inside github
 
