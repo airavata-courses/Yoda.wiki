@@ -20,6 +20,32 @@ The updated docker images of each microservice can be pulled from the docker hub
 
 Credentials for docker hub: `docker ID: teamyoda; password: teamyoda123`
 
+## Kubernetes
+We have used master-slave cluster architecture to setup the application as deployments in Jetstream.
+We have 1 master node and 2 worker node to run the application and provide fault tolerance and high scalability.
+Each microservice is deployed using separate deployment files with each microservice having 3 replicas in the beginning, with horizontal autoscaling setup for each deployment.
+
+The IP for master and worker nodes:
+ > yoda-master  => 149.165.171.52
+
+ > yoda-worker1 => 149.165.171.39
+
+ > yoda-worker2 => 149.165.171.42
+
+The kubernetes details can be obtained once you ssh into the master node.
+> `Put the link to ssh script once done.`
+
+### Steps to check and edit kubernetes pods
+
+- `ssh -i <your-ssh-name> ubuntu@149.162.171.52` to ssh into the master node.
+- `kubectl get pods` to access data of all running kuberenetes pods
+- `kubectl delete pods/<pod_name>` to delete the pod.
+- `kubectl get pods` again to check if new pod was auto deployed.
+
+
+### **INFO: The master node should not be deleted as part of testing.**
+
+
 ## Contribution guidelines
 
 Link towards Contribution guidelines for testing CI/CD.
