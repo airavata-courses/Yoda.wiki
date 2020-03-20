@@ -96,6 +96,9 @@ Branch URL :
 ## Steps to reciprocate kube dashboard and do fault testing
 
 ## Showcase JMeter testing report for fault tolerance
+* ### 2 instances
+For 3000 Requests
+
 
 ## Improvements for future
 
