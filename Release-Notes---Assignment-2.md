@@ -20,11 +20,51 @@ The updated docker images of each microservice can be pulled from the docker hub
 
 Credentials for docker hub: `docker ID: teamyoda; password: teamyoda123`
 
-## Link towards Contribution guidelines page
+## Contribution guidelines
+
+Link towards Contribution guidelines for testing CI/CD.
 [Contribution Guidelines](https://github.com/airavata-courses/Yoda/wiki/Yoda-Contribution-Guidelines)
 
 ## List all the branches and availability of each inside github
+* ### Gateway Server:
 
+This layer acts as a middleware service to establish connection with every other service in the application and ensures the correctness.
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/GatewayServerAPI](https://github.com/airavata-courses/Yoda/tree/GatewayServerAPI)
+
+* ### Data User Service:
+
+This service is responsible for user login/registration related features. All user validations are handled by this service.        
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/UserAPI](https://github.com/airavata-courses/Yoda/tree/UserAPI)
+
+* ### Data User Interface Service
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/UserInterface](https://github.com/airavata-courses/Yoda/tree/UserInterface)
+
+* ### Data Retrieval Service
+
+Main aim of this service is to fetch data from the nexrad job on user’s request and successfully transfer the data to Data Model service.
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/DataRetrivalAPI](https://github.com/airavata-courses/Yoda/tree/DataRetrivalAPI)
+
+
+* ### Data Model Service
+Data received from Data Retrieval service is analysed and converted into the required form and passes to Data Post Processor service for further process.
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/DataModelAPI](https://github.com/airavata-courses/Yoda/tree/DataModelAPI)
+
+* ### Data PostProcessor Service
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/DataPostProcessorAPI](https://github.com/airavata-courses/Yoda/tree/DataPostProcessorAPI)
+
+* ### Data Session Management Service
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/SessionManagement](https://github.com/airavata-courses/Yoda/tree/SessionManagement)
+
+* ### Data RealTime Service
+Branch URL :
+[https://github.com/airavata-courses/Yoda/tree/RealTimeAPI](https://github.com/airavata-courses/Yoda/tree/RealTimeAPI)
 
 
 ## Steps to reciprocate kube dashboard and do fault testing
