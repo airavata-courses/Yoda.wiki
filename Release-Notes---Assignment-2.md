@@ -13,12 +13,19 @@
 - Utilised Travis CI to enable continuous integration, which is triggered via changes towards specific services.
 - (add comments on realtime service updation).
 
-## Detailed report on each improvement
+## Docker
+Used docker to containerize the the microservices and the user interfacce to work outside the box in any environment where docker is present. We have dockerized our 5 microservices and the API gateway server and the user interface.
+These docker images are updated via the CI/CD pipeline after each new change to any of this containers.
+The updated docker images of each microservice can be pulled from the docker hub.
+
+Credentials for docker hub: `docker ID: teamyoda; password: teamyoda123`
 
 ## Link towards Contribution guidelines page
 [Contribution Guidelines](https://github.com/airavata-courses/Yoda/wiki/Yoda-Contribution-Guidelines)
 
 ## List all the branches and availability of each inside github
+
+
 
 ## Steps to reciprocate kube dashboard and do fault testing
 
