@@ -32,15 +32,14 @@ The IP for master and worker nodes:
 
  > yoda-worker2 => 149.165.171.42
 
-The kubernetes details can be obtained once you ssh into the master node.
-> `Put the link to ssh script once done.`
-
 ### Steps to check and edit kubernetes pods
 
 [Follow these instructions](https://github.com/airavata-courses/Yoda/wiki/Release-Notes---Assignment-2#steps-to-reciprocate-kube-dashboard-and-do-fault-testing)
 
 
 ### **INFO: The master node should not be deleted as part of testing.**
+
+## Auto setup project with bash script
 
 
 ## Contribution guidelines
