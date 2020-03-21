@@ -37,10 +37,7 @@ The kubernetes details can be obtained once you ssh into the master node.
 
 ### Steps to check and edit kubernetes pods
 
-- `ssh -i <your-ssh-name> ubuntu@149.162.171.52` to ssh into the master node.
-- `kubectl get pods` to access data of all running kuberenetes pods
-- `kubectl delete pods/<pod_name>` to delete the pod.
-- `kubectl get pods` again to check if new pod was auto deployed.
+[Follow these instructions](https://github.com/airavata-courses/Yoda/wiki/Release-Notes---Assignment-2/_edit#steps-to-check-and-edit-kubernetes-pods)
 
 
 ### **INFO: The master node should not be deleted as part of testing.**
@@ -94,6 +91,11 @@ Branch URL :
 
 
 ## Steps to reciprocate kube dashboard and do fault testing
+
+- `ssh -i <your-ssh-name> ubuntu@149.162.171.52` to ssh into the master node.
+- `kubectl get pods` to access data of all running kubernetes pods
+- `kubectl delete pods/<pod_name>` to delete the pod.
+- `kubectl get pods` again to check if new pod was auto deployed.
 
 ## Showcase JMeter testing report for fault tolerance
 * ### 2 instances
