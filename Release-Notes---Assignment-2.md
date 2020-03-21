@@ -40,7 +40,7 @@ The IP for master and worker nodes:
 ### **INFO: The master node should not be deleted as part of testing.**
 
 ## Auto setup project with bash script
-
+[Scripts to auto deploy](https://github.com/airavata-courses/Yoda/wiki/Auto-Deploy-Scripts)
 
 ## Contribution guidelines
 
