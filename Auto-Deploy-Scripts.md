@@ -2,6 +2,17 @@
 
 ### Before you start with the scripts
 
+**Steps to replicate an ubuntu work environment**
+- Run an ubuntu dockerized container by executing the following command:
+`docker run -it --name=kube_setup ubuntu:latest`. This should land you inside the docker container.
+- To restart the container after exiting, do the following:
+ - `docker start kube_setup`
+ - `docker exec -it kube_setup /bin/bash`
+- Install the dependencies required to run openstream commands.
+ - Dependencies include: openssh-client, nano, python2.7, pip, ansible
+ - Follow these commands: [Pre-Openstack](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/730234884/Installing+the+Openstack+clients+on+Linux)
+
+**Prerequisite Steps**
 - Login into https://iu.jetstream-cloud.org/auth/login/ and ensure your allocation is TG-CCR*****43.
 - Download the TG-CCR180043-openrc v3 file.
 - Follow the steps in the [Openstack initial setup](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line)
@@ -14,7 +25,7 @@
 1. Clone the automated files from `git clone -b AutoSetup https://github.com/airavata-courses/Yoda.git`
 2. Place your openrc.sh file, public and private keys in git cloned folder
 3. cd automation/shellScripts
-4. run 'source preProcess.sh' (Windows user can use git bash and run ./preProcess.sh) and follow the instructions given on terminal (names should be provided properly)
+4. run 'source preProcess.sh' (Windows user can use git bash and run preProcess.sh) and follow the instructions given on terminal (names should be provided properly)
 5. Store the master and workers IP procured after running the above command.
 
 ### Setup Kubernetes master and slave config in the created VM's
@@ -25,9 +36,10 @@
 
 3. Replace the path for the public key in the last line in automation/kubernetes/initial.yml file.
 
-4. run 'bash ansible.sh' for Mac/ 'source ansible.sh' for Linux.
+4. run 'bash ansible.sh' for Mac or 'source ansible.sh' for Linux.
 
-5. After the above command is executed, your Kubernetes cluster should be created and you can verify that by using the below command: ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use VM ip)
+5. After the above command is executed, your Kubernetes cluster should be created and you can verify that by using the below command: 
+`ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use VM ip)`
 
 **To verify that the kubernetes setup has occured succesfully, please ssh into the master node and type `kubectl get nodes`**
 
