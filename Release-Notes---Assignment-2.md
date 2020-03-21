@@ -97,19 +97,35 @@ Branch URL :
 - `kubectl get pods` again to check if new pod was auto deployed.
 
 ## Showcase JMeter testing report for fault tolerance
-* ### 2 instances
+* ### 1 instance
+For 1000 Requests
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/1%20replica%20-%201000.png)
+
 For 3000 Requests
-![dashboard](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/Screenshot%20(44).png)
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/1%20replica%20-%203000.png)
 
 For 5000 Requests
-![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/Screenshot%20(45).png)
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/1%20replica%20-%205000.png)
 
-For 7000 Requests
-![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/Screenshot%20(46).png)
+* ### 3 instances
+For 1000 Requests
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/3%20replicas%20-%201000.png)
 
-For 10000 Requests
-![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/Screenshot%20(47).png)
+For 3000 Requests
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/3%20replicas%20-%203000.png)
 
+For 5000 Requests
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/3%20replicas%20-%205000.png)
+
+* ### 5 instances
+For 1000 Requests
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/5%20replicas%20-%201000.png)
+
+For 3000 Requests
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/5%20replicas%20-%203000.png)
+
+For 5000 Requests
+![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/5%20replicas%20-%205000.png)
 
 ## Improvements for future
 
