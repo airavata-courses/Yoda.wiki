@@ -51,43 +51,49 @@ Link towards Contribution guidelines for testing CI/CD.
 
 * ### User Interface
 This acts as an interface which is responsible for communicating with other services to fetch the data requested by user and display the desired results.
+<br/>
 Branch URL :
 [https://github.com/airavata-courses/Yoda/tree/UserInterface](https://github.com/airavata-courses/Yoda/tree/UserInterface)
 
 * ### Gateway Server:
 This layer acts as a middleware service to establish connection with every other service in the application and ensures the correctness of features.
+<br/>
 Branch URL :
 [https://github.com/airavata-courses/Yoda/tree/GatewayServerAPI](https://github.com/airavata-courses/Yoda/tree/GatewayServerAPI)
 
 * ### User Service:
-This service is responsible for user login/registration related features. All user validations are handled by this service.        
+This service is responsible for user login/registration related features. All user validations are handled by this service.     
 Branch URL :
 [https://github.com/airavata-courses/Yoda/tree/UserAPI](https://github.com/airavata-courses/Yoda/tree/UserAPI)
 
 * ### Data Retrieval Service
 This service is used to generate a session_id for the particular user and to propagate the details of the users request on to the model service.
+<br/>
 Branch URL :
 [https://github.com/airavata-courses/Yoda/tree/DataRetrivalAPI](https://github.com/airavata-courses/Yoda/tree/DataRetrivalAPI)
 
-
 * ### Data Model Service
 Main aim of this service is to fetch data from the nexrad job with the users request and successfully transfer the data to Data PostProcess service.
+<br/>
 Branch URL :
 [https://github.com/airavata-courses/Yoda/tree/DataModelAPI](https://github.com/airavata-courses/Yoda/tree/DataModelAPI)
 
 * ### Data PostProcess Service
 Data received from Data Model service is analysed and the graph for the same is plotted using python libraries. The generated image is stored via imgur cloud and the necessary data to fetch the results are passed on to the session management service to data handling.
+<br/>
 Branch URL :
 [https://github.com/airavata-courses/Yoda/tree/DataPostProcessorAPI](https://github.com/airavata-courses/Yoda/tree/DataPostProcessorAPI)
 
 * ### Session Management Service
 This service is responsible for maintaining the user activities done while running the nexrad jobs. It stores all the necessary information in MongoDB and fetches them as required for facilitating user activities.
+<br/>
 Branch URL :
 [https://github.com/airavata-courses/Yoda/tree/SessionManagement](https://github.com/airavata-courses/Yoda/tree/SessionManagement)
 
 * ### RealTime Service
 This service takes as argument from the user,the location to which they require the real time data. Then it internally uses external API calls to fetch the realtime data and display it to the user.
 Branch URL :
+<br/>
 [https://github.com/airavata-courses/Yoda/tree/RealTimeAPI](https://github.com/airavata-courses/Yoda/tree/RealTimeAPI)
 
 
