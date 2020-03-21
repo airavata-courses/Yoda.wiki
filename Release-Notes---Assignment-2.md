@@ -37,7 +37,7 @@ The kubernetes details can be obtained once you ssh into the master node.
 
 ### Steps to check and edit kubernetes pods
 
-[Follow these instructions](https://github.com/airavata-courses/Yoda/wiki/Release-Notes---Assignment-2/_edit#steps-to-check-and-edit-kubernetes-pods)
+[Follow these instructions](https://github.com/airavata-courses/Yoda/wiki/Release-Notes---Assignment-2#steps-to-reciprocate-kube-dashboard-and-do-fault-testing)
 
 
 ### **INFO: The master node should not be deleted as part of testing.**
