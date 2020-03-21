@@ -60,3 +60,8 @@ Once you have verified that the cluster is setup, up and running, now we move to
 Enjoy the app!
 
 
+
+References to generate the script:
+- [**Milan Chheta**](https://github.com/milanchheta)
+
+
