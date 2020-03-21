@@ -91,10 +91,13 @@ Branch URL :
 
 ## Steps to reciprocate kube dashboard and do fault testing
 
+> Before trying to ssh into the machine, please contact any of the developers for assistance on adding your public ssh key as an authorized access member.
+
 - `ssh -i <your-ssh-name> ubuntu@149.162.171.52` to ssh into the master node.
 - `kubectl get pods` to access data of all running kubernetes pods
 - `kubectl delete pods/<pod_name>` to delete the pod.
 - `kubectl get pods` again to check if new pod was auto deployed.
+
 
 ## Showcase JMeter testing report for fault tolerance
 * ### 1 instance
