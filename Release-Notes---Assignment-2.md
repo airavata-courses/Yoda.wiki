@@ -127,5 +127,10 @@ For 3000 Requests
 For 5000 Requests
 ![](https://github.com/airavata-courses/Yoda/blob/jmeter/Jmeter%20Analysis/5%20replicas%20-%205000.png)
 
+|            | 1 instance                         | 3 instances                        | 5 instances                         |
+|------------|------------------------------------|------------------------------------|-------------------------------------|
+| 1000 users | Throughput-47.1/sec Error - 7.2 %  | Throughput-43.5/sec Error - 2.8 %  | Throughput-88/sec Error - 19.4 %    |
+| 3000 users | Throughput-5.7/sec Error - 21.93 % | Throughput-27.2/sec Error - 33.2 % | Throughput-129.8/sec Error - 20.4 % |
+| 5000 users | Throughput-13.1/sec Error - 55.2 % | Throughput-46.7/sec Error - 53.6 % | Throughput-17.3/sec Error - 15.88 % |
 ## Improvements for future
 
