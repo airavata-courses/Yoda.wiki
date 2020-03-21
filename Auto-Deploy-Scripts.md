@@ -11,7 +11,7 @@
 
 ### Setup new VM's in Jetstream
 
-1. git clone -b AutoSetup https://github.com/airavata-courses/Yoda.git
+1. Clone the automated files from `git clone -b AutoSetup https://github.com/airavata-courses/Yoda.git`
 2. Place your openrc.sh file, public and private keys in git cloned folder
 3. cd automation/shellScripts
 4. run 'source preProcess.sh' (Windows user can use git bash and run ./preProcess.sh) and follow the instructions given on terminal (names should be provided properly)
