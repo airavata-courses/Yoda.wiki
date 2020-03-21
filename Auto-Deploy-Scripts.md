@@ -61,7 +61,6 @@ Enjoy the app!
 
 
 
-References to generate the script:
-- [**Milan Chheta**](https://github.com/milanchheta)
+Generated script in collaborated with [**Milan Chheta**](https://github.com/milanchheta)
 
 
