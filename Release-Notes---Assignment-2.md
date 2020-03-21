@@ -92,8 +92,8 @@ Branch URL :
 
 * ### RealTime Service
 This service takes as argument from the user,the location to which they require the real time data. Then it internally uses external API calls to fetch the realtime data and display it to the user.
-Branch URL :
-<br/>
+ <br/>
+Branch URL 
 [https://github.com/airavata-courses/Yoda/tree/RealTimeAPI](https://github.com/airavata-courses/Yoda/tree/RealTimeAPI)
 
 
