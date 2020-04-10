@@ -101,7 +101,7 @@ Branch URL
 
 > Before trying to ssh into the machine, please contact any of the developers for assistance on adding your public ssh key as an authorized access member in [Contacts](https://github.com/airavata-courses/Yoda/wiki/Yoda-Contribution-Guidelines#testing-kubernetes).
 
-- `ssh -i <your-ssh-name> ubuntu@149.162.171.52` to ssh into the master node.
+- `ssh -i <your-ssh-name> ubuntu@149.165.171.52` to ssh into the master node.
 - `kubectl get pods` to access data of all running kubernetes pods
 - `kubectl delete pods/<pod_name>` to delete the pod.
 - `kubectl get pods` again to check if new pod was auto deployed.
