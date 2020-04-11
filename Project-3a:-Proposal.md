@@ -4,7 +4,7 @@ The weather dashboard is a distributed system hosted on Openstack Jetstream buil
 
 ## Problem Statement
 
-The current system only supports distributed architecture with individual services interacting via Kafka or Http, with request level authentication using JWT tokens for end users. The current application does not know when to re route to new service instance during request fail.
+The current system only supports distributed architecture with individual services interacting via Kafka or Http, with request level authentication using JWT tokens for end users. The current application does not know when to re-route to new service instance during request fail.
 
 There is no resource to manage the service network complexity, like load balancing, seamless deployment or secure inter-service communication. 
 
