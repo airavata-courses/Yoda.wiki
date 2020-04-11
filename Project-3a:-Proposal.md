@@ -4,7 +4,7 @@ The weather dashboard is a distributed system hosted on Openstack Jetstream buil
 
 ## Problem Statement
 
-The current system only supports distributed architecture with individual services interacting via Kafka or Http, with request level authentication using JWT tokens for end users. The current application does not know when to re route to new serviec instance during request fail.
+The current system only supports distributed architecture with individual services interacting via Kafka or Http, with request level authentication using JWT tokens for end users. The current application does not know when to re route to new service instance during request fail.
 
 There is no resource to manage the service network complexity, like load balancing, seamless deployment or secure inter-service communication. 
 
@@ -27,7 +27,7 @@ Similar to the design of the proposed solution, we would like to split the imple
 ### Phase 1
 
 - Using Istio or similar tool, we plan to implement control and  data plane (sidecar proxy) for each microservice. 
-This iwll facilitate the **service discovery and registry** within our application.
+This will facilitate the **service discovery and registry** within our application.
 
 - We plan to setup load balancing and traffic routing by setting up circuit breakers, enabling our application to autoscale and be omnipresent even during service failures.
 
