@@ -143,9 +143,43 @@ echo http://$GATEWAY_URL/
 ```
 
 
-### Phase 4: Adding observabliity feature to the application:
+### Phase 4: Adding observability feature to the application:
 
-Even though the application is integrated with istio for managing the service mesh, we still dont have a view or a graphical interface to interact and understand how the application is connected. We also need to have a view where we can view the logs and even check the traffic routed. 
+**Kiali**
+<Enter>
+
+Kiali is an observability console for Istio with service mesh configuration capabilities. Kiali helps you define, validate, and observe the connections and microservices of your Istio service mesh. It provides basic structure of your service mesh and also provides the health of your mesh.
+The below image show a high-level view of service interactions.
+<Enter>
+
+![](https://github.com/airavata-courses/Yoda/blob/Images/KialiGraph.png)
+<Enter>
+
+**Grafana**
+<Enter>
+
+Grafana is a web-based interface for viewing service mesh traffic data. It displays the metric graphically.
+Below image shows Performance Dashboard along the Service DashBoard
+<Enter>
+
+![](https://github.com/airavata-courses/Yoda/blob/Images/graphanaPerformaceDashBoard.png)
+<Enter>
+
+![](https://github.com/airavata-courses/Yoda/blob/Images/graphanaServiceDashBoard.png)
+
+**Prometheus**
+<Enter>
+
+Prometheus is a tool which istio provides for displaying logs captured which are emitted by the envoy side car attached to each pod.
+<Enter>
+
+![](https://github.com/airavata-courses/Yoda/blob/Images/prometheus_cpu_rate.png)
+<Enter>
+
+![](https://github.com/airavata-courses/Yoda/blob/Images/prometheus_http_requests.png)
+<Enter>
+
+Even though the application is integrated with istio for managing the service mesh, we still don't have a view or a graphical interface to interact and understand how the application is connected. We also need to have a view where we can view the logs and even check the traffic routed. 
 
 For this we need to utilize the addon Components that istio provides, Kiali, Grafana and Prometheus.
 
