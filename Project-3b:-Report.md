@@ -3,7 +3,7 @@
 ## Table of Contents
 
 - [Pre Requisites](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#pre-requisites)
-- [Links](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#links)
+- [Links](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#links-for-reference)
 - [Final Problem Statement](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#final-problem-statement)
 - [Differences from Initial Statement](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#differences-from-the-initial-statement)
 - [Problem Statement Development](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#problem-statement-development)
@@ -306,7 +306,7 @@ To install these add on components through kiali, we followed the steps explaine
 
 Now we can access each of the available dashboards and perform operations on them as explained below.
 
-Please refer to the [Links](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#links) section to get the links to each dashboard.
+Please refer to the [Links](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#links-for-reference) section to get the links to each dashboard.
 
 **Kiali**
 <Enter>
