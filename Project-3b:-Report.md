@@ -288,9 +288,9 @@ This phase was used to setup security for the application as well as setup the i
 
 2. For setting up the ingress gateway, we have to setup a Gateway config, which will set the ingress gateway as the default istio-ingressgateway and attach that to the service that is defined. We can set which hosts to accept the request from, which can be configured, depending on the application requirement.
 <br/>
-The gateway config can be viewed as: [Gateway Config](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/yoda-gateway.yaml)
+   - The gateway config can be viewed as: [Gateway Config](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/yoda-gateway.yaml)
 
-    We can also verify whether the gateway rule was applied properly by running: `kubectl get gateway` and see that the gateway was applied with the same name as the config file.
+   - We can also verify whether the gateway rule was applied properly by running: `kubectl get gateway` and see that the gateway was applied with the same name as the config file.
 
 3. For setting up the egress gateway, we have to setup the ServiceEntry configuration, for the service that is going to post/ upload content outside the application. This rule mainly configures the outward traffic from the application, to restrict the possible accessing of unwanted sites by the application. Thus, protecting it from both ways. An example of the service entry can be found in: [Service Entry](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/serviceEntry.yaml)
 <br/>
