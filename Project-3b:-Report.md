@@ -201,4 +201,53 @@ How did you evaluate your problem? Provide documentation that allows graders to 
 The development and implementation of such system which is governed and controlled via service mesh technology like Istio has given much more power to otherwise cluttered microservice architecture. This system, at present is much more friendly for understanding via the dashboards, and also easy to maintain and scale upon need.
 
 ## Team Member Contributions
-Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort. 
+Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort.
+
+ 
+**Goutham Gopal**
+
+| Issues                                                     | Issue Title                                                                |
+|------------------------------------------------------------|----------------------------------------------------------------------------|
+| [218](https://github.com/airavata-courses/Yoda/issues/218) | Setup Kiali, Grafana, prometheus                                           |
+| [219](https://github.com/airavata-courses/Yoda/issues/219) | Change automated deploy scripts                                            |
+| [220](https://github.com/airavata-courses/Yoda/issues/220) | Enhance the travis file for all services to support dynamic image updation |
+| [223](https://github.com/airavata-courses/Yoda/issues/223) | Setup istio service mesh                                                   |
+| [224](https://github.com/airavata-courses/Yoda/issues/224) | Setup ingress gateway                                                      |
+| [225](https://github.com/airavata-courses/Yoda/issues/225) | Setup virtual service for DataModelAPI                                     |
+| [226](https://github.com/airavata-courses/Yoda/issues/226) | Setup destination rule                                                     |
+| [227](https://github.com/airavata-courses/Yoda/issues/227) | Setup virtual service for DataPostProcessorAPI                             |
+| [228](https://github.com/airavata-courses/Yoda/issues/228) | Setup virtual service for DataRetrievalAPI                                 |
+| [229](https://github.com/airavata-courses/Yoda/issues/229) | Setup virtual service for GatewayServerAPI                                 |
+| [231](https://github.com/airavata-courses/Yoda/issues/231) | Setup virtual service for SessionManagement                                |
+| [234](https://github.com/airavata-courses/Yoda/issues/234) | Implement traffic routing                                                  |
+| [235](https://github.com/airavata-courses/Yoda/issues/235) | Move istio files to istio branch                                           |
+|                                                            |                                                                            |
+
+**Tanvi Thote**
+
+| Issues                                                     | Issue Title                                        |
+|------------------------------------------------------------|----------------------------------------------------|
+| [216](https://github.com/airavata-courses/Yoda/issues/216) | Create canary deployment file for RealTime Service |
+| [217](https://github.com/airavata-courses/Yoda/issues/217) | Create canary deployment file for UserAPI Service  |
+| [221](https://github.com/airavata-courses/Yoda/issues/221) | Create canary deployment file for User Interface   |
+| [230](https://github.com/airavata-courses/Yoda/issues/230) | Setup virtual service for RealTimeAPI              |
+| [232](https://github.com/airavata-courses/Yoda/issues/232) | Setup virtual service for UserAPI                  |
+| [233](https://github.com/airavata-courses/Yoda/issues/233) | Setup virtual service for User Interface           |
+
+
+**Shruti Desai**
+
+| Issues                                                     | Issue Title                                                             |
+|------------------------------------------------------------|-------------------------------------------------------------------------|
+| [211](https://github.com/airavata-courses/Yoda/issues/211) | Create canary deployment file for DataModelAPI Service                  |
+| [212](https://github.com/airavata-courses/Yoda/issues/212) | Create canary deployment file for DataPostProcessorAPI Service          |
+| [213](https://github.com/airavata-courses/Yoda/issues/213) | Create canary deployment file for DataRetrievalAPI Service              |
+| [214](https://github.com/airavata-courses/Yoda/issues/214) | Create canary deployment file for Gateway Service                       |
+| [215](https://github.com/airavata-courses/Yoda/issues/215) | Create canary deployment file for SessionManagement Service             |
+| [235](https://github.com/airavata-courses/Yoda/issues/235) | Testing auto update image file for DataModel(canary deployment)         |
+| [237](https://github.com/airavata-courses/Yoda/issues/237) | Testing auto update image file for DataPostProcessor(canary deployment) |
+| [238](https://github.com/airavata-courses/Yoda/issues/238) | Testing auto update image file for DataRetrieval(canary deployment)     |
+| [239](https://github.com/airavata-courses/Yoda/issues/239) | Testing auto update image file for GatewayServer(canary deployment)     |
+| [240](https://github.com/airavata-courses/Yoda/issues/240) | Testing auto update image file for RealTime(canary deployment)          |
+| [241](https://github.com/airavata-courses/Yoda/issues/241) | Testing auto update image file for SessionManagement(canary deployment) |
+| [242](https://github.com/airavata-courses/Yoda/issues/242) | Testing auto update image file for UserService(canary deployment)       |
