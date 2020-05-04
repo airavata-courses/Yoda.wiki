@@ -13,10 +13,6 @@ Clone any of the below branches using the above command:
 1. UserInterface
 1. UserAPI
 
-If you wish to run all the microservices together, clone the development branch 
-<br/>
-`git clone -b development https://github.com/airavata-courses/Yoda.git`
-
 ### Steps to test the CI/CD pipeline:
 
 - Make minor change to the code.
