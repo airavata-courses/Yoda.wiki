@@ -287,4 +287,6 @@ Summarize what each team member contributed. Each team member should list git co
 | [242](https://github.com/airavata-courses/Yoda/issues/242) | Testing auto update image file for UserService(canary deployment)       |
 
 
+![](https://github.com/airavata-courses/Yoda/blob/Images/ezgif.com-video-to-gif.gif)
+
 
