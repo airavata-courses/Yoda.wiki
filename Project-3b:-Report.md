@@ -299,8 +299,21 @@ The gateway config can be viewed as: [Gateway Config](https://raw.githubusercont
 All of the above configurations are also viewable from the kiali dashboard as well. For this we need to go to the graph section in the kiali dashboard and then analyze by setting various filters.
 
 ### Phase 4: Adding observabliity feature to the application:
+
+This phase purely concentrates on implementing observability features for viewing how our system is performing and how our metrics are being generated.
+
+To install these add on components through kiali, we followed the steps explained in the Implementaion section: Phase 4.
+
+Now we can access each of the available dashboards and perform operations on them as explained below.
+
+Please refer to the [Links](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#links) section to get the links to each dashboard.
+
 **Kiali**
 <Enter>
+
+> Authentication:
+  username: admin
+  password: admin
 
 Kiali is an observability console for Istio with service mesh configuration capabilities. Kiali helps you define, validate, and observe the connections and microservices of your Istio service mesh. It provides basic structure of your service mesh and also provides the health of your mesh.
 The below image show a high-level view of service interactions.
