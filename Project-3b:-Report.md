@@ -353,6 +353,12 @@ Prometheus is a tool which istio provides for displaying logs captured which are
 
 The development and implementation of such system which is governed and controlled via service mesh technology like Istio has given much more power to otherwise cluttered microservice architecture. This system, at present is much more friendly for understanding via the dashboards, and also easy to maintain and scale upon need.
 
+After evaluation of each phases it is clear that all the necessary problems were tackled and we have successfully implemented various service mesh technologies.
+
+We can now use this learning, as a stepping stone to try and contribute towards Apache open source project, MFT where there is no real implementation of Service Mesh yet. 
+
+The main outcome of this phase of the project is to make this learning and demonstration as an example and a starter guide for people who wants to get acquainted with service mesh technologies, which as mentioned above can be used to contribute to other areas.
+
 ## Team Member Contributions
 Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort.
 
