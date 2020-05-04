@@ -2,6 +2,8 @@
 
 ## Table of Contents
 
+- [Pre Requisites](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#pre-requisites)
+- [Links](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#links)
 - [Final Problem Statement](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#final-problem-statement)
 - [Differences from Initial Statement](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#differences-from-the-initial-statement)
 - [Problem Statement Development](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#problem-statement-development)
@@ -18,6 +20,24 @@
   - [Phase 4](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#phase-4-adding-observabliity-feature-to-the-application-1)
 - [Conclusions and Outcomes](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#conclusions-and-outcomes)
 - [Team Member Contributions](https://github.com/airavata-courses/Yoda/wiki/Project-3b:-Report#team-member-contributions)
+
+## Pre Requisites
+
+Access to the master node has to be requested by contacting any of the team members to add your public ssh key as authorized key in the master node.
+
+The master node can be then accessed from your workstation as follows:
+  - ssh -i <**path to your public key**> ubuntu@149.165.171.52
+
+This needs to be remembered, while viewing any evaluation criteria that requires you to run from the master node.
+
+## Links for Reference
+
+- [Weather Dashboard Application](http://149.165.171.52:30690/)
+- [Kiali](http://149.165.171.52:30038/kiali/)
+- [Grafana](http://149.165.171.52:32241/?orgId=1)
+- [Prometheus](http://149.165.171.52:30328/graph)
+
+
 ## Final Problem Statement
 
 The present system that we had built as a part of the course was a product of a microservice architecture, which was decoupled and stabilized by using docker to build images of different services and kubernetes to utilize these images to deploy pods which setup the web application for external use with the help of JetStream. This induced a requirement to handle the developing traffic with the growing number of requests. Thus, we implemeted various service mesh technologies which can be utilized to control, observe and upgrade the traffic and the services involved with the application.
@@ -143,8 +163,9 @@ echo http://$GATEWAY_URL/
 ```
 
 
-### Phase 4: Adding observability feature to the application:
-Even though the application is integrated with istio for managing the service mesh, we still don't have a view or a graphical interface to interact and understand how the application is connected. We also need to have a view where we can view the logs and even check the traffic routed. 
+### Phase 4: Adding observabliity feature to the application:
+
+Even though the application is integrated with istio for managing the service mesh, we still dont have a view or a graphical interface to interact and understand how the application is connected. We also need to have a view where we can view the logs and even check the traffic routed. 
 
 For this we need to utilize the addon Components that istio provides, Kiali, Grafana and Prometheus.
 
@@ -185,16 +206,96 @@ EOF
 After completion, we can access these dashboards by appending the nodeIP with the port for each service.
 
 ## Evaluation
-How did you evaluate your problem? Provide documentation that allows graders to reproduce your evaluations.
+
+We evaluated the implementation of the service mesh in our application in phases, as we were developing in phases.
+
+This below documentation would help in evalutaing each phase with respect to the work done in the these phases.
+
+This part will just cover the steps through which you can evaluate each phases. In essence there will be code snippets which you can run on the either the master node of the kubernetes cluster, from the application or via viewing any of the dashboards. 
+
+For each test, it will be mentioned beforehand which area it can be tested from.
 
 ### Phase 1: Setup Istio and attach sidecars with each service.
 
+In this phase, we setup istio and attached the sidecars to each of the services. 
+
+1. The istio install verification can be done by running the following command in the master node:
+`istioctl verify-install`
+
+> This query is to actually verify whether we can install istio in our system. But once, it is installed, if we run it again, it should throw an error for already installed istio.
+
+</Insert screenshot/>
+
+2. You can also verify if the istio has deployed all required services to the cluster. This can be done by running the following command:
+`kubectl -n istio-system get all`
+
+</Insert screenshot/>
+
+3. To test if the sidecars are injected automatically is a bit tricky. Even though istio supports auto-injection. We have to re deploy our application for the first time after istio installation to re deploy the sidecars. To test if each pod has an attached sidecar, we can use the following command:
+`kubectl describe pod <pod_name>`.
+
+example: `kubectl describe pod data-model-dev-primary-7c5b74fbcd-fftx`
+
+</Insert screenshot/>
+
+As you can see, this shows the containers present in the pod, in which one of them is the envoy sidecar which was auto injected.
+
 ### Phase 2: Setup Canary Updation rule.
+
+In this phase, we had concentrated on implementing canary build logic for all of our services in our cluster. For this we utilized a open source technology called Flagger which is compatible with Istio.
+
+> This was mainly referenced from the link : [Flagger Istio](https://docs.flagger.app/tutorials/istio-progressive-delivery).
+
+1. Installed flagger using kustomize as follows: <br/>
+   Run the command: `kubectl apply -k github.com/weaveworks/flagger//kustomize/istio`
+
+2. We have used the flagger kustomize installer to install flagger on our system, which will tag itself with the istio installation. 
+   <br/>This can be cross verified by running: `kubectl -n istio-system get deployment`
+<br/>Here you will be able to see that flagger is attached as a deployment to the istio system.
+</Insert screenshot/>
+
+3. Now for updating our services in a canary method we have to first define a canary kind configuration file for that service. An example of the configuration file: [Canary for Front end](https://raw.githubusercontent.com/airavata-courses/Yoda/UserInterface/ui/canary.yaml)
+
+4. Now once we have setup our canary file, we can optionally implement a HPA kind configuration, which will auto implement horizontal pod scaling. This hpa config can be accessed inside the canary file.
+Example of such a hpa file: [Hpa for front end](https://raw.githubusercontent.com/airavata-courses/Yoda/UserInterface/ui/hpa.yaml)
+
+5. We can verify that canaries and hpa for all services are deployed in the cluster by running the following commands.
+   ```
+   - kubectl get canaries - for getting all the deployed canaries
+   - kubectl get hpa - for getting all the hpa attached to each pod
+   ```
+    If you notice while getting all hpa, you can see that the service pods which were scaled out by the canary are also present, which will have 0 replicas and the primary set service will have the specified number of replicas.
+</Insert screenshot/>
+
+6. We can test the canary deployment by updating any of the microservice and watching the canary in action. This can be done as follows:
+
+    - Update any of the microservices as explained here: [Contribution Guidelines](https://github.com/airavata-courses/Yoda/wiki/Yoda-Contribution-Guidelines)
+    - Now go to the master node and run the command: `watch kubectl describe canary <deployment name>`
+
+    This will show the updated status whenever the traffic updates and then promotes the new update as primary if all goes well.
 
 ### Phase 3: Setting up security and Ingress/ Egress gateways:
 
-### Phase 4: Adding observability feature to the application:
+This phase was used to setup security for the application as well as setup the ingress and egress gateways for the applictation.
 
+1. For setting up security, we setup a config called PeerAuthentication, in which we specify which namespace which has to be protected with the mode. if it is STRICT, then no requests from any other service outside of the namespace will be allowed.
+   The file for setting up peer authentication is as: [Peer Authentication](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/peerAuthentication.yaml)
+
+    - You can check if the authentication rule is applied by running the command: `kubectl get peerauthentication`
+
+2. For setting up the ingress gateway, we have to setup a Gateway config, which will set the ingress gateway as the default istio-ingressgateway and attach that to the service that is defined. We can set which hosts to accept the request from, which can be configured, depending on the application requirement.
+<br/>
+The gateway config can be viewed as: [Gateway Config](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/yoda-gateway.yaml)
+
+    We can also verify whether the gateway rule was applied properly by running: `kubectl get gateway` and see that the gateway was applied with the same name as the config file.
+
+3. For setting up the egress gateway, we have to setup the ServiceEntry configuration, for the service that is going to post/ upload content outside the application. This rule mainly configures the outward traffic from the application, to restrict the possible accessing of unwanted sites by the application. Thus, protecting it from both ways. An example of the servic entry can be found in: [Service Entry](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/serviceEntry.yaml)
+<br/>
+    We can also verify that we have setup the service entry by applying the command: `kubectl get serviceEntry` and it will show the hosts that are accesible from the application.
+
+All of the above configurations are also viewable from the kiali dashboard as well. For this we need to go to the graph section in the kiali dashboard and then analyze by setting various filters.
+
+### Phase 4: Adding observabliity feature to the application:
 **Kiali**
 <Enter>
 
@@ -228,7 +329,6 @@ Prometheus is a tool which istio provides for displaying logs captured which are
 
 ![](https://github.com/airavata-courses/Yoda/blob/Images/prometheus_http_requests.png)
 <Enter>
-
 
 ## Conclusions and Outcomes
 
@@ -288,5 +388,3 @@ Summarize what each team member contributed. Each team member should list git co
 
 
 ![](https://github.com/airavata-courses/Yoda/blob/Images/ezgif.com-video-to-gif.gif)
-
-
