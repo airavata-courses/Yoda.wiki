@@ -224,19 +224,19 @@ In this phase, we setup istio and attached the sidecars to each of the services.
 
 > This query is to actually verify whether we can install istio in our system. But once, it is installed, if we run it again, it should throw an error for already installed istio.
 
-</Insert screenshot/>
+![](https://github.com/airavata-courses/Yoda/blob/Images/verify-install.png)
 
 2. You can also verify if the istio has deployed all required services to the cluster. This can be done by running the following command:
 `kubectl -n istio-system get all`
 
-</Insert screenshot/>
+![](https://github.com/airavata-courses/Yoda/blob/Images/isito_get_all.png)
 
 3. To test if the sidecars are injected automatically is a bit tricky. Even though istio supports auto-injection. We have to re deploy our application for the first time after istio installation to re deploy the sidecars. To test if each pod has an attached sidecar, we can use the following command:
 `kubectl describe pod <pod_name>`.
 
 example: `kubectl describe pod data-model-dev-primary-7c5b74fbcd-fftx`
 
-</Insert screenshot/>
+![](https://github.com/airavata-courses/Yoda/blob/Images/describe_pod.png)
 
 As you can see, this shows the containers present in the pod, in which one of them is the envoy sidecar which was auto injected.
 
@@ -252,7 +252,7 @@ In this phase, we had concentrated on implementing canary build logic for all of
 2. We have used the flagger kustomize installer to install flagger on our system, which will tag itself with the istio installation. 
    <br/>This can be cross verified by running: `kubectl -n istio-system get deployment`
 <br/>Here you will be able to see that flagger is attached as a deployment to the istio system.
-</Insert screenshot/>
+![](https://github.com/airavata-courses/Yoda/blob/Images/get_deployment.png)
 
 3. Now for updating our services in a canary method we have to first define a canary kind configuration file for that service. An example of the configuration file: [Canary for Front end](https://raw.githubusercontent.com/airavata-courses/Yoda/UserInterface/ui/canary.yaml)
 
@@ -274,6 +274,9 @@ Example of such a hpa file: [Hpa for front end](https://raw.githubusercontent.co
 
     This will show the updated status whenever the traffic updates and then promotes the new update as primary if all goes well.
 
+![](https://github.com/airavata-courses/Yoda/blob/Images/ScaleDown.png)
+<Enter>
+
 ### Phase 3: Setting up security and Ingress/ Egress gateways:
 
 This phase was used to setup security for the application as well as setup the ingress and egress gateways for the applictation.
@@ -289,7 +292,7 @@ The gateway config can be viewed as: [Gateway Config](https://raw.githubusercont
 
     We can also verify whether the gateway rule was applied properly by running: `kubectl get gateway` and see that the gateway was applied with the same name as the config file.
 
-3. For setting up the egress gateway, we have to setup the ServiceEntry configuration, for the service that is going to post/ upload content outside the application. This rule mainly configures the outward traffic from the application, to restrict the possible accessing of unwanted sites by the application. Thus, protecting it from both ways. An example of the servic entry can be found in: [Service Entry](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/serviceEntry.yaml)
+3. For setting up the egress gateway, we have to setup the ServiceEntry configuration, for the service that is going to post/ upload content outside the application. This rule mainly configures the outward traffic from the application, to restrict the possible accessing of unwanted sites by the application. Thus, protecting it from both ways. An example of the service entry can be found in: [Service Entry](https://raw.githubusercontent.com/airavata-courses/Yoda/Istio/serviceEntry.yaml)
 <br/>
     We can also verify that we have setup the service entry by applying the command: `kubectl get serviceEntry` and it will show the hosts that are accesible from the application.
 
@@ -304,6 +307,9 @@ The below image show a high-level view of service interactions.
 <Enter>
 
 ![](https://github.com/airavata-courses/Yoda/blob/Images/KialiGraph.png)
+<Enter>
+
+![](https://github.com/airavata-courses/Yoda/blob/Images/ezgif.com-video-to-gif.gif)
 <Enter>
 
 **Grafana**
